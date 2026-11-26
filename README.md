@@ -1,51 +1,29 @@
-# Olá, eu sou Matheus Moura Marrara 👋
+### Hi there, I'm Matheus Moura Marrara 👋
 
-Desenvolvedor com experiência em desenvolvimento e manutenção de aplicações web, com atuação em PHP, JavaScript, Oracle SQL e SQL Server. Atualmente estou direcionando minha carreira para desenvolvimento **Back-End**, com foco em **Java**, **Kotlin**, **Spring Boot**, **APIs REST**, **Git** e **Docker**.
+**Software & Data Developer** based in Campinas, Brazil 🇧🇷  
+*Turning raw engineering and operational data into actionable insights through SQL analytics, web tools, and AI-assisted workflows.*
 
-## Sobre mim
+---
 
-- 🎯 Foco atual em desenvolvimento Back-End
-- 💻 Estudando e desenvolvendo projetos com **Java**, **Kotlin** e **Spring Boot**
-- 🗄️ Experiência com bancos de dados relacionais e manutenção de sistemas
-- 🔧 Interesse em APIs REST, arquitetura em camadas, microsserviços e boas práticas de desenvolvimento
-- 📍 Campinas - SP
+### 🚀 About Me
 
-## Tecnologias e Ferramentas
+* 💻 Experience building web-based analytics tools, custom dashboards, and data management systems.
+* 📊 Focused on the intersection of **Software Engineering**, **SQL Data Analysis**, and **Engineering Excellence** (DORA & Flow Metrics).
+* 🤖 Daily practitioner of **AI-assisted development** (Cursor IDE, custom `.cursor/rules`, structured prompting, and automated workflows) to accelerate prototyping and analytical visibility.
+* 🌱 Currently exploring **Model Context Protocol (MCP)** integrations and lightweight **Next.js** internal tooling for SDLC optimization.
 
-### Linguagens
-- Java
-- Kotlin
-- PHP
-- JavaScript
+---
 
-### Back-End
-- Spring Boot
-- APIs REST
-- Arquitetura em camadas
-- Microsserviços
-
-### Banco de Dados
-- SQL
-- Oracle SQL
-- SQL Server
-- PostgreSQL
-
-### Ferramentas
-- Git
-- GitHub
-- Docker
-- Postman
-- Insomnia
-- Apidog
-
-### API REST com Spring Boot
-Projeto focado em operações CRUD, integração com banco de dados relacional e organização em camadas.
-
-### Projeto Back-End com Java/Kotlin
-Aplicação voltada para prática de boas práticas de desenvolvimento, estruturação de serviços e versionamento com Git.
+### 🛠️ Core Tech Stack
 
 
-## Contato
+* **Data & Analytics:** `Oracle SQL` • `SQL Server` • `PostgreSQL` • `MySQL` • `SQLite` • `Query Optimization` • `Data Visualization`
+* **Web & Front-End:** `TypeScript` • `Next.js` • `React` • `JavaScript` • `HTML5` • `CSS3` • `Tailwind CSS`
+* **Back-End & DevOps:** `Java` • `Kotlin` • `Spring Boot` • `PHP` • `C#` • `REST APIs` • `Docker` • `Git` • `GitHub`
+* **AI & SDLC Workflows:** `Cursor IDE` • `Custom .mdc Rules` • `Prompt Engineering` • `Markdown` • `DORA & Flow Metrics`
 
-- LinkedIn: [Matheus Moura Marrara](https://br.linkedin.com/in/matheus-moura-marrara-0922a0140)
-- E-mail: [theusmm75@gmail.com](mailto:theusmm75@gmail.com)
+---
+
+### 📫 Let's Connect
+
+**LinkedIn:** [Matheus Moura Marrara](https://br.linkedin.com/in/matheus-moura-marrara-0922a0140)
